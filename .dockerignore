@@ -1,0 +1,8 @@
+node_modules
+dist
+data
+*.sqlite
+*.pid
+*.zip
+.env
+.jwt_secret
